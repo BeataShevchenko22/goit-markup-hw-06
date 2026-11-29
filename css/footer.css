@@ -1,0 +1,114 @@
+.footer {
+  background: #2e2f42;
+  padding: 100px 0;
+}
+.footer-descr {
+  font-family: 'Roboto', sans-serif;
+  color: #f4f4fd;
+  max-width: 264px;
+  margin-top: 16px;
+}
+.footer-socials-item {
+  display: flex;
+}
+.footer-socials {
+  display: inline-block;
+}
+.caption {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #fff;
+  margin-bottom: 16px;
+}
+.footer-socials-list {
+  display: flex;
+  gap: 16px;
+}
+.footer-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  width: 40px;
+  height: 40px;
+  background-color: #4d5ae5;
+  color: #f4f4fd;
+  transition: background-color 250ms ease-in-out;
+}
+.footer-link:hover,
+.footer-link:focus {
+  background-color: #31d0aa;
+}
+.footer-item {
+}
+.footer-list {
+  display: flex;
+}
+.footer-container {
+  display: flex;
+  flex-direction: row;
+  gap: 0;
+  max-width: 100%;
+}
+.logo-footer-container {
+  margin-right: 120px;
+  max-width: 100%;
+}
+.footer-email {
+  border: 1px solid #fff;
+  border-radius: 4px;
+  padding: 8px 16px;
+  width: 264px;
+  height: 40px;
+  background-color: rgba(0, 0, 0, 0);
+  color: #fff;
+  transition: border-color 250ms ease-in-out;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
+}
+.footer-email::placeholder {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.16667;
+  letter-spacing: 0.04em;
+  color: #fff;
+}
+.footer-email:focus,
+.footer-email:hover {
+  border-color: #31d0aa;
+}
+.footer-subscribe {
+  margin-left: auto;
+}
+.footer-form {
+  display: flex;
+  gap: 24px;
+}
+.footer-button {
+  display: flex;
+  border-radius: 4px;
+  padding: 8px 24px;
+  width: 165px;
+  height: 40px;
+  max-width: 165px;
+  background-color: #4d5ae5;
+  border: 0px solid transparent;
+  gap: 16px;
+  align-items: center;
+  color: #fff;
+  transition: background-color 250ms ease-in-out;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+}
+.footer-button:hover,
+.footer-button:focus {
+  background-color: #31d0aa;
+}

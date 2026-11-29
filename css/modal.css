@@ -1,0 +1,198 @@
+.backdrop {
+  background-color: rgba(46, 47, 66, 0.4);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+.backdrop.is-open {
+  opacity: 1;
+  pointer-events: auto;
+  visibility: visible;
+}
+.modal {
+  border-radius: 4px;
+  padding: 72px 24px 24px;
+  width: 408px;
+  height: 582px;
+  box-shadow:
+    0 1px 1px 0 rgba(0, 0, 0, 0.14),
+    0 1px 3px 0 rgba(0, 0, 0, 0.12),
+    0 2px 1px 0 rgba(0, 0, 0, 0.2);
+  background: #fcfcfc;
+  position: relative;
+}
+.modal-descr {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  text-align: center;
+  color: #2e2f42;
+  margin-bottom: 16px;
+}
+.button-close {
+  border: 1px solid rgba(46, 47, 66, 0.4);
+  border-radius: 24px;
+  width: 24px;
+  height: 24px;
+  background-color: #e7e9fc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  color: #2e2f42;
+  transition:
+    background-color 250ms ease-in-out,
+    color 250ms ease-in-out;
+}
+.button-close:hover,
+.button-close:focus {
+  background-color: #404bbf;
+  color: #fff;
+}
+.button-close-icon {
+}
+.modal-input-icon {
+  position: absolute;
+  top: 8px;
+  left: 16px;
+  color: #2e2f42;
+  transition: color 250ms ease-in-out;
+}
+.input-container {
+  position: relative;
+  margin-bottom: 8px;
+}
+
+.modal-input {
+  border: 1px solid rgba(46, 47, 66, 0.4);
+  border-radius: 4px;
+  padding: 8px 38px;
+  width: 360px;
+  height: 40px;
+  max-width: 360px;
+  min-height: 40px;
+  font-family: 'Roboto', sans-serif;
+  color: #434455;
+  transition: border-color 250ms ease-in-out;
+}
+.modal-input:focus {
+  border-color: #4d5ae5;
+}
+.modal-input:focus + .modal-input-icon {
+  color: #4d5ae5;
+}
+.modal-comment {
+  border: 1px solid rgba(46, 47, 66, 0.4);
+  border-radius: 4px;
+  padding: 8px 16px;
+  width: 360px;
+  height: 120px;
+  resize: none;
+  transition: border-color 250ms ease-in-out;
+  display: inline-block;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.16667;
+  letter-spacing: 0.04em;
+  color: #434455;
+  margin-bottom: 16px;
+}
+.modal-comment::placeholder {
+  color: rgba(46, 47, 66, 0.4);
+}
+.modal-comment:focus {
+  border-color: #4d5ae5;
+}
+.modal-label-comment {
+  margin-bottom: 16px;
+  display: inline-block;
+  font-family: 'Roboto', sans-serif;
+  font-size: 12px;
+  line-height: 1.16667;
+  letter-spacing: 0.04em;
+  color: #8e8f99;
+  margin-bottom: 4px;
+}
+.checkbox-agreement {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 2px;
+  border: 0.88px solid rgba(46, 47, 66, 0.4);
+  margin-right: 8px;
+  transition:
+    border-color 250ms ease-in-out,
+    background-color 250ms ease-in-out;
+}
+.agreement-text {
+  font-family: 'Roboto', sans-serif;
+  font-size: 12px;
+  line-height: 1.16667;
+  letter-spacing: 0.04em;
+  color: #8e8f99;
+}
+.agreement-link {
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  color: #4d5ae5;
+}
+.checkbox-agreement-icon {
+  color: #f4f4fd;
+  opacity: 0;
+  transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.orig-checkbox:checked + .agreement > .checkbox-agreement {
+  border-color: transparent;
+  background-color: #404bbf;
+}
+.orig-checkbox:checked
+  + .agreement
+  > .checkbox-agreement
+  .checkbox-agreement-icon {
+  opacity: 1;
+}
+.modal-button {
+  border-radius: 4px;
+  padding: 16px 32px;
+  width: 169px;
+  height: 56px;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+  background-color: #4d5ae5;
+  display: block;
+  margin: 0 auto;
+  border: 0px solid transparent;
+  transition: background-color 250ms ease-in-out;
+  color: #fff;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+.modal-button:hover,
+.modal-button:focus {
+  background-color: #404bbf;
+}
+.agreement-container {
+  margin-bottom: 24px;
+}
+.modal-label {
+  font-family: 'Roboto', sans-serif;
+  font-size: 12px;
+  line-height: 1.16667;
+  letter-spacing: 0.04em;
+  color: #8e8f99;
+  margin-bottom: 4px;
+  display: block;
+}

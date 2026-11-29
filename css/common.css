@@ -1,0 +1,82 @@
+body {
+  font-family: 'Roboto', 'Raleway', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #434455;
+  background-color: #fff;
+}
+ol,
+ul {
+  margin: 0;
+  padding-left: 0;
+  list-style-type: none;
+}
+p {
+  margin: 0;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+address {
+  font-style: normal;
+}
+
+.logo-header {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33333;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #2e2f42;
+  margin-right: 76px;
+  padding: 24px 0;
+}
+.logo-footer {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33333;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #f4f4fd;
+}
+.logo-accent {
+  color: #4d5ae5;
+}
+.container {
+  width: 1158px;
+  margin: 0 auto;
+  padding: 0px 15px;
+}
+.sr-only {
+  position: absolute; /* Виймає елемент з потоку, щоб не впливав на сусідів */
+  width: 1px; /* Зменшує ширину до 1 пікселя */
+  height: 1px; /* Зменшує висоту до 1 пікселя */
+  margin: -1px; /* Зміщує елемент, щоб він не займав видимого місця */
+  border: 0; /* Прибирає рамку */
+  padding: 0; /* Прибирає внутрішні відступи */
+  white-space: nowrap; /* Запобігає переносу тексту */
+  overflow: hidden; /* Приховує будь-який вміст, що виходить за межі 1x1 пікселя */
+  clip: rect(0 0 0 0); /* Обрізає видиму область елемента */
+  clip-path: inset(50%); /* Альтернатива clip для сучасних браузерів */
+}
+button,
+input,
+textarea {
+  outline: none;
+  font-family: inherit;
+}
